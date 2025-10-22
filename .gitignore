@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.build/
+.dist/
+.Python
+.venv/
+venv/
+ENV/
+
+# Jupyter/Notebook
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/
+
+# Local data/artifacts
+*.log
+*.tmp
+*.temp
+*.csv
+*.xlsx
+*.tsv
+!tests/data/*.csv
+!tests/data/*.xlsx
+!tests/data/*.tsv
